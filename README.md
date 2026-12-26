@@ -15,9 +15,9 @@
 <!--START_SYSTEM-->
 ```txt
 OS        : Arch Linux x86_64
-Kernel    : Linux 6.12.1-arch1-1
+Kernel    : Linux 7.3.10-zen1-1-zen
 WM        : Hyprland (wayland-session)
-Shell     : zsh 5.9 (omz)
+Shell     : fish 4.10.0 / zsh 5.9.3 (omz)
 Editor    : Neovim (Remote) / VS Code
 Uptime    : up 4 hours, 20 minutes
 ```
